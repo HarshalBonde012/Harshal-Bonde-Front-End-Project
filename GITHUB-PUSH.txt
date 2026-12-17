@@ -1,0 +1,24 @@
+GITHUB UPLOAD — QUICK GUIDE
+
+GitHub username: HarshalBonde012
+Repository name: ForesightFlow-Stock-Dashboard
+
+1. Open https://github.com/new
+2. Repository name: ForesightFlow-Stock-Dashboard
+3. Choose Public.
+4. Leave README, .gitignore and License unchecked (this folder already contains the README).
+5. Click Create repository.
+
+Then open this project folder in VS Code and run these commands in the terminal:
+
+git init
+git add .
+git commit -m "Initial commit - ForesightFlow Stock Dashboard"
+git branch -M main
+git remote add origin https://github.com/HarshalBonde012/Harshal-Bonde-Front-End-Project.git
+git push -u origin main
+
+If Git asks you to sign in, complete the GitHub browser sign-in prompt.
+
+After the push, the repository link will be:
+https://github.com/HarshalBonde012/Harshal-Bonde-Front-End-Project

@@ -1,0 +1,14 @@
+FORESIGHTFLOW — QUICK START
+
+1. Extract this ZIP.
+2. Open the extracted folder in VS Code.
+3. Open Terminal > New Terminal.
+4. Run:
+   npm install
+   npm run dev
+5. Open the localhost URL printed by Vite.
+
+IMPORTANT:
+- Use this folder as the latest project.
+- The original stock_dashboard.json is kept unchanged.
+- Do not open index.html directly; use the Vite localhost URL.

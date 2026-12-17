@@ -1,0 +1,306 @@
+{
+  "kpis": [
+    {
+      "label": "Sell-through, 10 days",
+      "value": 0.082,
+      "format": "percent",
+      "change": -0.3,
+      "changeUnit": "points",
+      "note": "Share of available units sold."
+    },
+    {
+      "label": "Gross margin, 10 days",
+      "value": 2310000,
+      "format": "inr",
+      "change": -5,
+      "changeUnit": "percent"
+    },
+    {
+      "label": "Stock at cost, period end",
+      "value": 42300000,
+      "format": "inr",
+      "note": "14,837 units from 416 suppliers"
+    }
+  ],
+  "stores": [
+    "Store A",
+    "Store B",
+    "Store C"
+  ],
+  "productGroups": [
+    {
+      "name": "Paithani",
+      "shortLimit": 6,
+      "longLimit": 16,
+      "weeksOfCover": {
+        "Store A": 14.6,
+        "Store B": 16.7,
+        "Store C": 33.7
+      }
+    },
+    {
+      "name": "Banarasi silk",
+      "shortLimit": 6,
+      "longLimit": 16,
+      "weeksOfCover": {
+        "Store A": 15.3,
+        "Store B": 11.5,
+        "Store C": 20.8
+      }
+    },
+    {
+      "name": "Kanjeevaram",
+      "shortLimit": 6,
+      "longLimit": 16,
+      "weeksOfCover": {
+        "Store A": 13.4,
+        "Store B": 12.5,
+        "Store C": 26.3
+      }
+    },
+    {
+      "name": "Handloom cotton",
+      "shortLimit": 4,
+      "longLimit": 10,
+      "weeksOfCover": {
+        "Store A": 15.7,
+        "Store B": 17.3,
+        "Store C": 17.0
+      }
+    },
+    {
+      "name": "Everyday sarees",
+      "shortLimit": 3,
+      "longLimit": 8,
+      "weeksOfCover": {
+        "Store A": 15.2,
+        "Store B": 18.9,
+        "Store C": 10.6
+      }
+    },
+    {
+      "name": "Lehengas",
+      "shortLimit": 8,
+      "longLimit": 20,
+      "weeksOfCover": {
+        "Store A": 20.7,
+        "Store B": 11.6,
+        "Store C": 22.7
+      }
+    },
+    {
+      "name": "Kurtas",
+      "shortLimit": 3,
+      "longLimit": 8,
+      "weeksOfCover": {
+        "Store A": 19.3,
+        "Store B": 14.9,
+        "Store C": 11.9
+      }
+    }
+  ],
+  "storeShares": [
+    {
+      "store": "Store A",
+      "stockShare": 0.38,
+      "salesShare": 0.38
+    },
+    {
+      "store": "Store B",
+      "stockShare": 0.36,
+      "salesShare": 0.35
+    },
+    {
+      "store": "Store C",
+      "stockShare": 0.26,
+      "salesShare": 0.28
+    }
+  ],
+  "lockedPanel": {
+    "id": "price-insights",
+    "title": "Price-cut suggestions",
+    "priceInr": 799
+  },
+  "transfers": [
+    {
+      "design": "PA-1181",
+      "productGroup": "Paithani",
+      "from": "Store B",
+      "to": "Store A",
+      "units": 4,
+      "costValueInr": 37200,
+      "confidence": "Move now",
+      "why": "Store A has 3.5 weeks of cover against a short limit of 6. Store B has 31 against a long limit of 16."
+    },
+    {
+      "design": "BA-1042",
+      "productGroup": "Banarasi silk",
+      "from": "Store A",
+      "to": "Store B",
+      "units": 4,
+      "costValueInr": 25400,
+      "confidence": "Move now",
+      "why": "Store B has 2.7 weeks of cover against a short limit of 6. Store A has 28 against a long limit of 16."
+    },
+    {
+      "design": "PA-1022",
+      "productGroup": "Paithani",
+      "from": "Store B",
+      "to": "Store A",
+      "units": 3,
+      "costValueInr": 23550,
+      "confidence": "Move now",
+      "why": "Store A has 0.0 weeks of cover against a short limit of 6. Store B has 36 against a long limit of 16."
+    },
+    {
+      "design": "LE-1248",
+      "productGroup": "Lehengas",
+      "from": "Store A",
+      "to": "Store B",
+      "units": 2,
+      "costValueInr": 13600,
+      "confidence": "Move now",
+      "why": "Store B has 0.0 weeks of cover against a short limit of 8. Store A has 39 against a long limit of 20."
+    },
+    {
+      "design": "HA-1106",
+      "productGroup": "Handloom cotton",
+      "from": "Store B",
+      "to": "Store A",
+      "units": 5,
+      "costValueInr": 10000,
+      "confidence": "Move now",
+      "why": "Store A has 0.0 weeks of cover against a short limit of 4. Store B has 25 against a long limit of 10."
+    },
+    {
+      "design": "EV-1337",
+      "productGroup": "Everyday sarees",
+      "from": "Store B",
+      "to": "Store A",
+      "units": 11,
+      "costValueInr": 8800,
+      "confidence": "Move now",
+      "why": "Store A has 0.0 weeks of cover against a short limit of 3. Store B has 24 against a long limit of 8."
+    },
+    {
+      "design": "EV-1080",
+      "productGroup": "Everyday sarees",
+      "from": "Store B",
+      "to": "Store A",
+      "units": 9,
+      "costValueInr": 7650,
+      "confidence": "Move now",
+      "why": "Store A has 0.6 weeks of cover against a short limit of 3. Store B has 47 against a long limit of 8."
+    },
+    {
+      "design": "EV-1181",
+      "productGroup": "Everyday sarees",
+      "from": "Store B",
+      "to": "Store A",
+      "units": 10,
+      "costValueInr": 7500,
+      "confidence": "Move now",
+      "why": "Store A has 0.0 weeks of cover against a short limit of 3. Store B has 19 against a long limit of 8."
+    },
+    {
+      "design": "KU-1125",
+      "productGroup": "Kurtas",
+      "from": "Store A",
+      "to": "Store B",
+      "units": 9,
+      "costValueInr": 6750,
+      "confidence": "Move now",
+      "why": "Store B has 0.0 weeks of cover against a short limit of 3. Store A has 18 against a long limit of 8."
+    },
+    {
+      "design": "EV-1049",
+      "productGroup": "Everyday sarees",
+      "from": "Store B",
+      "to": "Store A",
+      "units": 8,
+      "costValueInr": 6400,
+      "confidence": "Move now",
+      "why": "Store A has 0.0 weeks of cover against a short limit of 3. Store B has 16 against a long limit of 8."
+    },
+    {
+      "design": "EV-1352",
+      "productGroup": "Everyday sarees",
+      "from": "Store B",
+      "to": "Store A",
+      "units": 7,
+      "costValueInr": 5600,
+      "confidence": "Move now",
+      "why": "Store A has 0.0 weeks of cover against a short limit of 3. Store B has 12 against a long limit of 8."
+    },
+    {
+      "design": "HA-1220",
+      "productGroup": "Handloom cotton",
+      "from": "Store A",
+      "to": "Store B",
+      "units": 4,
+      "costValueInr": 5400,
+      "confidence": "Move now",
+      "why": "Store B has 0.0 weeks of cover against a short limit of 4. Store A has 12 against a long limit of 10."
+    },
+    {
+      "design": "EV-1259",
+      "productGroup": "Everyday sarees",
+      "from": "Store B",
+      "to": "Store A",
+      "units": 7,
+      "costValueInr": 4550,
+      "confidence": "Move now",
+      "why": "Store A has 0.0 weeks of cover against a short limit of 3. Store B has 18 against a long limit of 8."
+    },
+    {
+      "design": "EV-1121",
+      "productGroup": "Everyday sarees",
+      "from": "Store B",
+      "to": "Store A",
+      "units": 8,
+      "costValueInr": 4400,
+      "confidence": "Move now",
+      "why": "Store A has 0.0 weeks of cover against a short limit of 3. Store B has 50 against a long limit of 8."
+    },
+    {
+      "design": "EV-1400",
+      "productGroup": "Everyday sarees",
+      "from": "Store B",
+      "to": "Store A",
+      "units": 7,
+      "costValueInr": 4200,
+      "confidence": "Move now",
+      "why": "Store A has 0.0 weeks of cover against a short limit of 3. Store B has 24 against a long limit of 8."
+    },
+    {
+      "design": "KA-1203",
+      "productGroup": "Kanjeevaram",
+      "from": "Store C",
+      "to": "Store A",
+      "units": 2,
+      "costValueInr": 18400,
+      "confidence": "Small trial",
+      "why": "Store A has 4.1 weeks of cover against a short limit of 6. Store C has 26 against a long limit of 16."
+    },
+    {
+      "design": "LE-1311",
+      "productGroup": "Lehengas",
+      "from": "Store C",
+      "to": "Store B",
+      "units": 1,
+      "costValueInr": 6900,
+      "confidence": "Small trial",
+      "why": "Store B has 5.2 weeks of cover against a short limit of 8. Store C has 23 against a long limit of 20."
+    },
+    {
+      "design": "KU-1188",
+      "productGroup": "Kurtas",
+      "from": "Store C",
+      "to": "Store B",
+      "units": 3,
+      "costValueInr": 1950,
+      "confidence": "Watch",
+      "why": "Store B has 1.0 weeks of cover against a short limit of 3, with under 2 sales. Store C has 9 against a long limit of 8."
+    }
+  ]
+}
